@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ocean Current Prediction</title>
+</head>
+<body>
+
+<h2>Ocean Surface Current Prediction</h2>
+
+<form action="/predict" method="post">
+
+SSH:
+<input type="text" name="ssh"><br><br>
+
+SSH Anomaly:
+<input type="text" name="ssh_anom"><br><br>
+
+Latitude:
+<input type="text" name="latitude"><br><br>
+
+Longitude:
+<input type="text" name="longitude"><br><br>
+
+dSSH/dy:
+<input type="text" name="dssh_dy"><br><br>
+
+dSSH/dx:
+<input type="text" name="dssh_dx"><br><br>
+
+Coriolis:
+<input type="text" name="coriolis"><br><br>
+
+Geostrophic U:
+<input type="text" name="u_geo"><br><br>
+
+Geostrophic V:
+<input type="text" name="v_geo"><br><br>
+
+Sin Time:
+<input type="text" name="sin_time"><br><br>
+
+Cos Time:
+<input type="text" name="cos_time"><br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+<h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
